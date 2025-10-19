@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="fillups.xsl"?>
+<fillups>
+    <row id="1">
+        <tStamp>1578696834</tStamp>
+        <interval>0</interval>
+        <weight>0</weight>
+    </row>
+    <row id="2">
+        <tStamp>1578849651</tStamp>
+        <interval>11982</interval>
+        <weight>29</weight>
+        <avgTemp>3.59</avgTemp>
+    </row>
+</fillups>

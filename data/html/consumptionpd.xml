@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="consumptionpd.xsl"?>
+<feedpd>
+    <row id="1">
+        <tStamp>1578614400</tStamp>
+        <interval>1</interval>
+        <weight>0</weight>
+    </row>
+    <row id="2">
+        <tStamp>1578700800</tStamp>
+        <interval>3144</interval>
+        <weight>7</weight>
+    </row>
+    <row id="3">
+        <tStamp>1578700800</tStamp>
+        <interval>9334</interval>
+        <weight>22</weight>
+    </row>
+</feedpd>

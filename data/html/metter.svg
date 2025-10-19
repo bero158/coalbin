@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:osb="http://www.openswatchbook.org/uri/2009/osb"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="103.26154"
+   height="51.633572"
+   viewBox="0 0 74.267472 74.267472"
+   version="1.1"
+   id="svg8"
+   inkscape:version="0.92.4 (5da689c313, 2019-01-14)"
+   sodipodi:docname="metter.svg">
+  <defs
+     id="defs2">
+    <marker
+       inkscape:stockid="Arrow1Lstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lstart"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path6002"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000003pt;stroke-opacity:1"
+         transform="matrix(0.8,0,0,0.8,10,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <linearGradient
+       id="linearGradient5998"
+       osb:paint="solid">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop5996" />
+    </linearGradient>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="5.6568542"
+     inkscape:cx="17.069779"
+     inkscape:cy="29.85605"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="true"
+     units="px"
+     showguides="true"
+     inkscape:guide-bbox="true"
+     inkscape:lockguides="true"
+     inkscape:snap-center="true"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     scale-x="0.21922"
+     viewbox-height="100">
+    <sodipodi:guide
+       position="-15.875,26.458333"
+       orientation="0,1"
+       id="guide10"
+       inkscape:locked="true" />
+    <sodipodi:guide
+       position="-7.9374999,0"
+       orientation="0,1"
+       id="guide12"
+       inkscape:locked="true" />
+    <sodipodi:guide
+       position="0,26.458333"
+       orientation="1,0"
+       id="guide18"
+       inkscape:locked="true" />
+    <sodipodi:guide
+       position="26.458333,31.75"
+       orientation="1,0"
+       id="guide20"
+       inkscape:locked="true" />
+    <sodipodi:guide
+       position="-23.8125,13.229167"
+       orientation="0,1"
+       id="guide22"
+       inkscape:locked="true" />
+    <inkscape:grid
+       type="xygrid"
+       id="grid24"
+       spacingx="2.6458333"
+       spacingy="2.6458333"
+       originx="4.1305466"
+       originy="-149.16494" />
+    <sodipodi:guide
+       position="13.229166,18.520833"
+       orientation="1,0"
+       id="guide3731"
+       inkscape:locked="true" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-28.131863,-207.34124)">
+    <g
+       id="g6412"
+       transform="matrix(5.3411545,0,0,5.3411545,-5.3925962,-1234.0599)">
+      <path
+         inkscape:connector-curvature="0"
+         id="path6318"
+         d="M 1.4e-6,283.77082 A 13.229165,13.229165 0 0 1 13.229166,270.54165 v 0 a 13.229165,13.229165 0 0 1 13.229165,13.22917"
+         style="fill:none;stroke:#818181;stroke-width:1.34937501;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-dashoffset:12.27931213;stroke-opacity:1" />
+      <path
+         transform="matrix(0.26458333,0,0,0.26458333,0,270.54165)"
+         id="path6318-5"
+         d="M 11.697777,17.860611 C 3.8308065,27.236111 -0.00747099,38.651374 -0.00115222,50.002007"
+         style="fill:none;stroke:#f21010;stroke-width:5.0999999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-dashoffset:12.27931213;stroke-opacity:1"
+         inkscape:connector-curvature="0" />
+      <path
+         transform="matrix(0.26458333,0,0,0.26458333,0,270.54165)"
+         id="path6407"
+         d="M 99.999973,50.000934 A 49.999993,49.999993 0 0 0 88.302194,17.860611"
+         style="fill:none;stroke:#0cf624;stroke-width:5.0999999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-dashoffset:12.27931213;stroke-opacity:1"
+         inkscape:connector-curvature="0" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="configure.xsl"?>
+<root>
+    <info>
+        <fieldset text="System information" id="systs">
+            <row id="1">
+                <text>Build Time</text>
+                <code>btime</code>
+                <value>1580065041</value>
+                <object>stime</object>
+            </row>
+            <row id="2">
+                <text>Version</text>
+                <code>fwver</code>
+                <value>0.4</value>
+                <object>text</object>
+            </row>
+            <row>
+                <text>Started at</text>
+                <code>start</code>
+                <value>1580065450</value>
+                <object>stime</object>
+            </row>
+            <row>
+                <text>Actual Time</text>
+                <code>now</code>
+                <value>1580065664</value>
+                <object>stime</object>
+            </row>
+            <row>
+                <text>RTC</text>
+                <code>rtc</code>
+                <value>Available</value>
+                <object>text</object>
+            </row>
+            <row>
+                <text>RTC Temperature</text>
+                <code>rtct</code>
+                <value>13.75</value>
+                <object>text</object>
+                <unit>°C</unit>
+            </row>
+            <row>
+                <text>RTC Battery</text>
+                <code>rtcb</code>
+                <value>OK</value>
+                <object>text</object>
+            </row>
+            <row>
+                <text>RTC Time</text>
+                <code>rtcd</code>
+                <value>1580065665</value>
+                <object>text</object>
+            </row>
+            <row>
+                <text>SSID</text>
+                <code>issid</code>
+                <value>slivnogate2</value>
+                <object>text</object>
+            </row>
+            <row>
+                <text>RSSI</text>
+                <code>rssi</code>
+                <value>52</value>
+                <object>text</object>
+                <unit>%</unit>
+            </row>
+            <row>
+                <text>IP</text>
+                <code>iip</code>
+                <value>10.0.0.41</value>
+                <object>text</object>
+            </row>
+            <row>
+                <text>GW</text>
+                <code>igw</code>
+                <value>10.0.0.138</value>
+                <object>text</object>
+            </row>
+            <row>
+                <text>Mask</text>
+                <code>igw</code>
+                <value>255.255.255.0</value>
+                <object>text</object>
+            </row>
+            <row>
+                <text>DNS</text>
+                <code>igw</code>
+                <value>8.8.8.8</value>
+                <object>text</object>
+            </row></fieldset></info>
+            <settings>
+                <fieldset text="Date and Time" id="dates">
+                    <row id="1">
+                        <name>Time Zone</name>
+                        <code>timezone</code>
+                        <value>-1</value>
+                        <fieldset>Date and Time</fieldset>
+                        <object>input</object>
+                        <unit></unit>
+                    </row>
+                    <row id="2">
+                        <name>Time Server</name>
+                        <code>timeserver</code>
+                        <value>195.113.144.201</value>
+                        <fieldset>Date and Time</fieldset>
+                        <object>select</object>
+                        <unit></unit>
+                    </row>
+                    <row>
+                        <name>Actual Time</name>
+                        <code>nows</code>
+                        <value>1580065664</value>
+                        <object>stime</object>
+                    </row>
+                </fieldset>
+                <fieldset text="Static IP settings" id="sips">
+                    <row id="3">
+                        <name>IP Address</name>
+                        <code>ip</code>
+                        <value>10.0.0.41</value>
+                        <fieldset>IP settings</fieldset>
+                        <object>input</object>
+                        <unit></unit>
+                    </row>
+                    <row id="4">
+                        <name>Subnet Mask</name>
+                        <code>mask</code>
+                        <value>255.255.255.0</value>
+                        <fieldset>IP settings</fieldset>
+                        <object>input</object>
+                        <unit></unit>
+                    </row>
+                    <row id="5">
+                        <name>Default Gateway</name>
+                        <code>gw</code>
+                        <value>10.0.0.138</value>
+                        <fieldset>IP settings</fieldset>
+                        <object>input</object>
+                        <unit></unit>
+                    </row>
+                    <row id="13">
+                        <name>SSID</name>
+                        <code>ssid</code>
+                        <value>slivnogate2</value>
+                        <fieldset>IP settings</fieldset>
+                        <object>input</object>
+                        <unit></unit>
+                    </row>
+                    <row id="14">
+                        <name>WiFi Password</name>
+                        <code>wifip</code>
+                        <value>pilsnerurquel</value>
+                        <fieldset>IP settings</fieldset>
+                        <object>passwd</object>
+                        <unit></unit>
+                    </row>
+                    <row id="17">
+                        <name>MQTT Server</name>
+                        <code>mqtts</code>
+                        <value>io.adafruit.com</value>
+                        <fieldset>IP settings</fieldset>
+                        <object>input</object>
+                        <unit></unit>
+                    </row>
+                    <row id="18">
+                        <name>MQTT Server Port</name>
+                        <code>mqtto</code>
+                        <value>1883</value>
+                        <fieldset>IP settings</fieldset>
+                        <object>input</object>
+                        <unit></unit>
+                    </row>
+                    <row id="19">
+                        <name>MQTT User Name</name>
+                        <code>mqttu</code>
+                        <value></value>
+                        <fieldset>IP settings</fieldset>
+                        <object>input</object>
+                        <unit></unit>
+                    </row>
+                    <row id="20">
+                        <name>MQTT Password</name>
+                        <code>mqttp</code>
+                        <value></value>
+                        <fieldset>IP settings</fieldset>
+                        <object>passwd</object>
+                        <unit></unit>
+                    </row>
+                    <row id="21">
+                        <name>DNS</name>
+                        <code>dns</code>
+                        <value>8.8.8.8</value>
+                        <fieldset>IP settings</fieldset>
+                        <object>input</object>
+                        <unit></unit>
+                    </row>
+                </fieldset>
+                <fieldset text="Coal Bin Params" id="cbses">
+                    <consumed>1217</consumed>
+                    <row id="6">
+                        <name>Volume</name>
+                        <code>vol</code>
+                        <value>300</value>
+                        <fieldset>Coal Bin Params</fieldset>
+                        <object>input</object>
+                        <unit>kg</unit>
+                    </row>
+                    <row id="7">
+                        <name>Time to Empty</name>
+                        <code>empty</code>
+                        <value>93884</value>
+                        <fieldset>Coal Bin Params</fieldset>
+                        <object>input</object>
+                        <unit>s</unit>
+                    </row>
+                    <row id="8">
+                        <name>Last Stocking</name>
+                        <code>lasts</code>
+                        <value></value>
+                        <fieldset>Coal Bin Params</fieldset>
+                        <object>input</object>
+                        <unit></unit>
+                    </row>
+                    <row id="15">
+                        <name>Thermometter 1</name>
+                        <code>dstm1</code>
+                        <value>Returning water</value>
+                        <fieldset>Coal Bin Params</fieldset>
+                        <object>input</object>
+                        <unit></unit>
+                    </row>
+                    <row id="16">
+                        <name>Thermometter 2</name>
+                        <code>dstm2</code>
+                        <value>Supply water</value>
+                        <fieldset>Coal Bin Params</fieldset>
+                        <object>input</object>
+                        <unit></unit>
+                    </row>
+                </fieldset>
+                <fieldset text="Units" id="units">
+                    <row id="11">
+                        <name>Temperature Unit</name>
+                        <code>tunit</code>
+                        <value>°C</value>
+                        <fieldset>Units</fieldset>
+                        <object>select</object>
+                        <unit></unit>
+                    </row>
+                    <row id="12">
+                        <name>Weight Unit</name>
+                        <code>wunit</code>
+                        <value>kg</value>
+                        <fieldset>Units</fieldset>
+                        <object>select</object>
+                        <unit></unit>
+                    </row>
+                </fieldset>
+                <fieldset text="System" id="systs">
+                    <row id="9">
+                        <name>User Name</name>
+                        <code>uname</code>
+                        <value></value>
+                        <fieldset>System</fieldset>
+                        <object>input</object>
+                        <unit></unit>
+                    </row>
+                    <row id="10">
+                        <name>Password</name>
+                        <code>passw</code>
+                        <value></value>
+                        <fieldset>System</fieldset>
+                        <object>input</object>
+                        <unit></unit>
+                    </row>
+                    <row id="22">
+                        <name>WU Station ID</name>
+                        <code>wuStationID</code>
+                        <value></value>
+                        <fieldset>System</fieldset>
+                        <object>input</object>
+                        <unit></unit>
+                    </row>
+                    <row id="23">
+                        <name>WU API Key</name>
+                        <code>wuApiKey</code>
+                        <value></value>
+                        <fieldset>System</fieldset>
+                        <object>input</object>
+                        <unit></unit>
+                    </row>
+                    <row id="24">
+                        <name>Google Geo Code</name>
+                        <code>geocode</code>
+                        <value></value>
+                        <fieldset>System</fieldset>
+                        <object>input</object>
+                        <unit></unit>
+                    </row>
+                </fieldset>
+            </settings>
+        </root>

@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="consumption.xsl"?>
+<feeds>
+    <row id="1">
+        <tStamp>1578699141</tStamp>
+        <interval>1</interval>
+        <weight>0</weight>
+    </row>
+    <row id="2">
+        <tStamp>1578765151</tStamp>
+        <interval>571</interval>
+        <weight>1</weight>
+    </row>
+    <row id="3">
+        <tStamp>1578766960</tStamp>
+        <interval>417</interval>
+        <weight>1</weight>
+    </row>
+    <row id="4">
+        <tStamp>1578768459</tStamp>
+        <interval>369</interval>
+        <weight>0</weight>
+    </row>
+    <row id="5">
+        <tStamp>1578770008</tStamp>
+        <interval>449</interval>
+        <weight>1</weight>
+    </row>
+    <row id="6">
+        <tStamp>1578777766</tStamp>
+        <interval>247</interval>
+        <weight>0</weight>
+    </row>
+    <row id="7">
+        <tStamp>1578779629</tStamp>
+        <interval>384</interval>
+        <weight>0</weight>
+    </row>
+    <row id="8">
+        <tStamp>1578781952</tStamp>
+        <interval>365</interval>
+        <weight>0</weight>
+    </row>
+    <row id="9">
+        <tStamp>1578783268</tStamp>
+        <interval>47</interval>
+        <weight>0</weight>
+    </row>
+    <row id="10">
+        <tStamp>1578785554</tStamp>
+        <interval>291</interval>
+        <weight>0</weight>
+    </row>
+    <row id="11">
+        <tStamp>1578786850</tStamp>
+        <interval>38</interval>
+        <weight>0</weight>
+    </row>
+    <row id="12">
+        <tStamp>1578788778</tStamp>
+        <interval>48</interval>
+        <weight>0</weight>
+    </row>
+    <row id="13">
+        <tStamp>1578790713</tStamp>
+        <interval>48</interval>
+        <weight>0</weight>
+    </row>
+    <row id="14">
+        <tStamp>1578792648</tStamp>
+        <interval>48</interval>
+        <weight>0</weight>
+    </row>
+    <row id="15">
+        <tStamp>1578794540</tStamp>
+        <interval>304</interval>
+        <weight>0</weight>
+    </row>
+    <row id="16">
+        <tStamp>1578796307</tStamp>
+        <interval>224</interval>
+        <weight>0</weight>
+    </row>
+    <row id="17">
+        <tStamp>1578797597</tStamp>
+        <interval>32</interval>
+        <weight>0</weight>
+    </row>
+    <row id="18">
+        <tStamp>1578799977</tStamp>
+        <interval>416</interval>
+        <weight>1</weight>
+    </row>
+    <row id="19">
+        <tStamp>1578801765</tStamp>
+        <interval>320</interval>
+        <weight>0</weight>
+    </row>
+    <row id="20">
+        <tStamp>1578803036</tStamp>
+        <interval>497</interval>
+        <weight>1</weight>
+    </row>
+    <row id="21">
+        <tStamp>1578805328</tStamp>
+        <interval>545</interval>
+        <weight>1</weight>
+    </row>
+    <row id="22">
+        <tStamp>1578807147</tStamp>
+        <interval>288</interval>
+        <weight>0</weight>
+    </row>
+    <row id="23">
+        <tStamp>1578808796</tStamp>
+        <interval>208</interval>
+        <weight>0</weight>
+    </row>
+    <row id="24">
+        <tStamp>1578810673</tStamp>
+        <interval>432</interval>
+        <weight>1</weight>
+    </row>
+    <row id="25">
+        <tStamp>1578812540</tStamp>
+        <interval>449</interval>
+        <weight>1</weight>
+    </row>
+    <row id="26">
+        <tStamp>1578814362</tStamp>
+        <interval>256</interval>
+        <weight>0</weight>
+    </row>
+    <row id="27">
+        <tStamp>1578816176</tStamp>
+        <interval>208</interval>
+        <weight>0</weight>
+    </row>
+    <row id="28">
+        <tStamp>1578817774</tStamp>
+        <interval>424</interval>
+        <weight>1</weight>
+    </row>
+    <row id="29">
+        <tStamp>1578819591</tStamp>
+        <interval>417</interval>
+        <weight>1</weight>
+    </row>
+    <row id="30">
+        <tStamp>1578821548</tStamp>
+        <interval>288</interval>
+        <weight>0</weight>
+    </row>
+    <row id="31">
+        <tStamp>1578823360</tStamp>
+        <interval>208</interval>
+        <weight>0</weight>
+    </row>
+    <row id="32">
+        <tStamp>1578824815</tStamp>
+        <interval>373</interval>
+        <weight>0</weight>
+    </row>
+    <row id="33">
+        <tStamp>1578826805</tStamp>
+        <interval>433</interval>
+        <weight>1</weight>
+    </row>
+    <row id="34">
+        <tStamp>1578828746</tStamp>
+        <interval>272</interval>
+        <weight>0</weight>
+    </row>
+    <row id="35">
+        <tStamp>1578830308</tStamp>
+        <interval>144</interval>
+        <weight>0</weight>
+    </row>
+    <row id="36">
+        <tStamp>1578832331</tStamp>
+        <interval>385</interval>
+        <weight>0</weight>
+    </row>
+    <row id="37">
+        <tStamp>1578834176</tStamp>
+        <interval>334</interval>
+        <weight>0</weight>
+    </row>
+    <row id="38">
+        <tStamp>1578837243</tStamp>
+        <interval>393</interval>
+        <weight>0</weight>
+    </row>
+    <row id="39">
+        <tStamp>1578839057</tStamp>
+        <interval>385</interval>
+        <weight>0</weight>
+    </row>
+    <row id="40">
+        <tStamp>1578840993</tStamp>
+        <interval>208</interval>
+        <weight>0</weight>
+    </row>
+    <row id="41">
+        <tStamp>1578841729</tStamp>
+        <interval>160</interval>
+        <weight>0</weight>
+    </row>
+    <row id="42">
+        <tStamp>1578848120</tStamp>
+        <interval>39</interval>
+        <weight>0</weight>
+    </row>
+    <row id="43">
+        <tStamp>1578851047</tStamp>
+        <interval>497</interval>
+        <weight>1</weight>
+    </row>
+</feeds>

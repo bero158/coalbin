@@ -1,0 +1,69 @@
+# Arduino build files
+*.hex
+*.elf
+*.eep
+*.bin
+
+# Arduino sketch build directory
+build/
+*.d
+*.o
+
+# Arduino IDE files
+*.ino.*
+*.cpp.*
+*.bak
+*.tmp
+*.dmp
+
+# MacOS files
+.DS_Store
+
+# Windows files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux files
+*~
+
+# VS Code settings
+.vscode/
+*.code-workspace
+
+# PlatformIO
+.pio/
+.pioenvs/
+.clang_complete
+.gcc-flags.json
+
+# Arduino CLI
+arduino-sketches/
+.sketches/
+
+# CMake / Make build directories
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Object files and executables
+*.exe
+*.out
+*.obj
+*.gch
+*.a
+*.so
+*.dSYM/
+
+# Logs
+*.log
+
+# Coverage files
+*.gcno
+*.gcda
+*.gcov
+
+*.image
+*.img
+*.iso

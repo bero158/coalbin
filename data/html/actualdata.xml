@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="actual.xsl"?>
+<root>
+    <row id="1">
+        <text>Time</text>
+        <code>now</code>
+        <value>1578852231</value>
+        <object>stime</object>
+    </row>
+    <row>
+        <text>Returning water</text>
+        <unit>°C</unit>
+        <code>dstm1</code>
+        <value>39.06</value>
+        <object>text</object>
+    </row>
+    <row>
+        <text>Supply water</text>
+        <unit>°C</unit>
+        <code>dstm2</code>
+        <value>43.13</value>
+        <object>text</object>
+    </row>
+    <row id="5">
+        <text>Last Fill Up</text>
+        <code>tolfu</code>
+        <value>1578849651</value>
+        <object>stime</object>
+    </row>
+    <row >
+        <text>Last Feeding</text>
+        <code>tolfe</code>
+        <value>1578851600</value>
+        <object>stime</object>
+    </row>
+    <row >
+        <text>Consumed Since Last Fill Up</text>
+        <unit>s</unit>
+        <code>cslfu</code>
+        <value>513</value>
+        <object>text</object>
+    </row>
+    <row >
+        <text>Consumed Since Last Fill Up</text>
+        <unit>kg</unit>
+        <code>cslfw</code>
+        <value>1</value>
+        <object>text</object>
+    </row>
+    <row >
+        <text>Bin</text>
+        <unit>%</unit>
+        <code>bfulp</code>
+        <value>100</value>
+        <object>text</object>
+    </row>
+    <row >
+        <text>Feeding</text>
+        <code>feedg</code>
+        <value>On</value>
+        <object>text</object>
+    </row>
+</root>

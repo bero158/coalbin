@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" type="text/css" href="coal.css" />
+    </head>
+<body>
+    <div id="header">
+            <iframe src="actualdata.xml" id="actualdataframe" scrolling="no"></iframe>        
+    </div>
+
+    <div id="main">
+        <div id="left-menu">
+            <ul>
+            <li><a href="consumptionpd.xml" target="resultframe">Daily Consumption</a></li>
+            <li><a href="consumption.xml" target="resultframe">Detailed Consumption</a></li>
+            <li><a href="fillups.xml" target="resultframe">Fill-Ups</a></li>
+            <li><a href="configure.xml" target="resultframe">Configuration</a></li>
+            <li><a href="log.xml" target="resultframe">System Log</a></li>
+            <li><a href="https://io.adafruit.com/bero158/dashboards/boiler?kiosk=true" target=”_blank”>Adafruit Dashboard</a></li>
+            </ul>
+        </div>
+        <div id="result">
+            <iframe name="resultframe" id="resultframe"></iframe>
+        </div>
+    </div>
+</body>
+
+</html>

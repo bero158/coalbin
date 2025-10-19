@@ -1,0 +1,1408 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="log.xsl"?>
+<logs>
+    <row id="1">
+        <tStamp>1578789816</tStamp>
+        <level>warning</level>
+        <text>MQTT Connection Failed -1Connection failed</text>
+    </row>
+    <row id="2">
+        <tStamp>1578819799</tStamp>
+        <level>warning</level>
+        <text>No NTP Response from: 195.113.144.201</text>
+    </row>
+    <row id="3">
+        <tStamp>1578824020</tStamp>
+        <level>warning</level>
+        <text>MQTT Connection Failed -1Connection failed</text>
+    </row>
+    <row id="4">
+        <tStamp>1578825220</tStamp>
+        <level>warning</level>
+        <text>MQTT Connection Failed -1Connection failed</text>
+    </row>
+    <row id="5">
+        <tStamp>1578835624</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="6">
+        <tStamp>1578835629</tStamp>
+        <level>info</level>
+        <text>SSID: slivnogate2</text>
+    </row>
+    <row id="7">
+        <tStamp>1578835629</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="8">
+        <tStamp>1578835629</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.141</text>
+    </row>
+    <row id="9">
+        <tStamp>1578835629</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="10">
+        <tStamp>1578835629</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="11">
+        <tStamp>1578835629</tStamp>
+        <level>info</level>
+        <text>DNS: 8.8.8.8</text>
+    </row>
+    <row id="12">
+        <tStamp>1578835629</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 42%</text>
+    </row>
+    <row id="13">
+        <tStamp>1578835630</tStamp>
+        <level>warning</level>
+        <text>No NTP Response from: 195.113.144.201</text>
+    </row>
+    <row id="14">
+        <tStamp>1578835643</tStamp>
+        <level>warning</level>
+        <text>MQTT Connection Failed -1Connection failed</text>
+    </row>
+    <row id="15">
+        <tStamp>1578842294</tStamp>
+        <level>info</level>
+        <text>Restart</text>
+    </row>
+    <row id="16">
+        <tStamp>1578842300</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="17">
+        <tStamp>1578842540</tStamp>
+        <level>warning</level>
+        <text>WiFi not connected!</text>
+    </row>
+    <row id="18">
+        <tStamp>1578842543</tStamp>
+        <level>info</level>
+        <text>Restart</text>
+    </row>
+    <row id="19">
+        <tStamp>1578842550</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="20">
+        <tStamp>1578842847</tStamp>
+        <level>info</level>
+        <text>SSID: slivnogate2</text>
+    </row>
+    <row id="21">
+        <tStamp>1578842847</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="22">
+        <tStamp>1578842847</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="23">
+        <tStamp>1578842847</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="24">
+        <tStamp>1578842847</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="25">
+        <tStamp>1578842847</tStamp>
+        <level>info</level>
+        <text>DNS: (IP unset)</text>
+    </row>
+    <row id="26">
+        <tStamp>1578842848</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 100%</text>
+    </row>
+    <row id="27">
+        <tStamp>1578842849</tStamp>
+        <level>warning</level>
+        <text>No NTP Response from: 195.113.144.201</text>
+    </row>
+    <row id="28">
+        <tStamp>1578842857</tStamp>
+        <level>warning</level>
+        <text>MQTT Connection Failed -1Connection failed</text>
+    </row>
+    <row id="29">
+        <tStamp>1578843214</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="30">
+        <tStamp>1578843219</tStamp>
+        <level>info</level>
+        <text>Setup - longpress - Forget WiFi</text>
+    </row>
+    <row id="31">
+        <tStamp>1578843219</tStamp>
+        <level>info</level>
+        <text>Restart</text>
+    </row>
+    <row id="32">
+        <tStamp>1578843225</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="33">
+        <tStamp>1578843252</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="34">
+        <tStamp>1578843257</tStamp>
+        <level>info</level>
+        <text>Setup - longpress - Forget WiFi</text>
+    </row>
+    <row id="35">
+        <tStamp>1578843257</tStamp>
+        <level>info</level>
+        <text>Restart</text>
+    </row>
+    <row id="36">
+        <tStamp>1578843263</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="37">
+        <tStamp>1578843319</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="38">
+        <tStamp>1578843324</tStamp>
+        <level>info</level>
+        <text>Setup - longpress - Forget WiFi</text>
+    </row>
+    <row id="39">
+        <tStamp>1578843324</tStamp>
+        <level>info</level>
+        <text>Restart</text>
+    </row>
+    <row id="40">
+        <tStamp>1578843330</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="41">
+        <tStamp>1578843335</tStamp>
+        <level>info</level>
+        <text>Setup - longpress - Forget WiFi</text>
+    </row>
+    <row id="42">
+        <tStamp>1578843335</tStamp>
+        <level>info</level>
+        <text>Restart</text>
+    </row>
+    <row id="43">
+        <tStamp>1578843342</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="44">
+        <tStamp>1578843630</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="45">
+        <tStamp>1578843639</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="46">
+        <tStamp>1578843769</tStamp>
+        <level>info</level>
+        <text>SSID: slivnogate2</text>
+    </row>
+    <row id="47">
+        <tStamp>1578843769</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="48">
+        <tStamp>1578843769</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.142</text>
+    </row>
+    <row id="49">
+        <tStamp>1578843770</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="50">
+        <tStamp>1578843770</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="51">
+        <tStamp>1578843770</tStamp>
+        <level>info</level>
+        <text>DNS: 8.8.8.8</text>
+    </row>
+    <row id="52">
+        <tStamp>1578843770</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 84%</text>
+    </row>
+    <row id="53">
+        <tStamp>1578843815</tStamp>
+        <level>info</level>
+        <text>Restart</text>
+    </row>
+    <row id="54">
+        <tStamp>1578843821</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="55">
+        <tStamp>1578843821</tStamp>
+        <level>info</level>
+        <text>SSID: </text>
+    </row>
+    <row id="56">
+        <tStamp>1578843821</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="57">
+        <tStamp>1578843821</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="58">
+        <tStamp>1578843821</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="59">
+        <tStamp>1578843821</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="60">
+        <tStamp>1578843821</tStamp>
+        <level>info</level>
+        <text>DNS: (IP unset)</text>
+    </row>
+    <row id="61">
+        <tStamp>1578843821</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 100%</text>
+    </row>
+    <row id="62">
+        <tStamp>1578843823</tStamp>
+        <level>warning</level>
+        <text>No NTP Response from: 195.113.144.201</text>
+    </row>
+    <row id="63">
+        <tStamp>1578843831</tStamp>
+        <level>warning</level>
+        <text>MQTT Connection Failed -1Connection failed</text>
+    </row>
+    <row id="64">
+        <tStamp>1578844174</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="65">
+        <tStamp>1578844174</tStamp>
+        <level>info</level>
+        <text>SSID: </text>
+    </row>
+    <row id="66">
+        <tStamp>1578844174</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="67">
+        <tStamp>1578844174</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="68">
+        <tStamp>1578844174</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="69">
+        <tStamp>1578844174</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="70">
+        <tStamp>1578844174</tStamp>
+        <level>info</level>
+        <text>DNS: (IP unset)</text>
+    </row>
+    <row id="71">
+        <tStamp>1578844174</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 100%</text>
+    </row>
+    <row id="72">
+        <tStamp>1578844176</tStamp>
+        <level>warning</level>
+        <text>No NTP Response from: 195.113.144.201</text>
+    </row>
+    <row id="73">
+        <tStamp>1578844184</tStamp>
+        <level>warning</level>
+        <text>MQTT Connection Failed -1Connection failed</text>
+    </row>
+    <row id="74">
+        <tStamp>1578844250</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="75">
+        <tStamp>1578844250</tStamp>
+        <level>info</level>
+        <text>SSID: </text>
+    </row>
+    <row id="76">
+        <tStamp>1578844250</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="77">
+        <tStamp>1578844250</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="78">
+        <tStamp>1578844250</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="79">
+        <tStamp>1578844250</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="80">
+        <tStamp>1578844250</tStamp>
+        <level>info</level>
+        <text>DNS: 8.8.8.8</text>
+    </row>
+    <row id="81">
+        <tStamp>1578844250</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 100%</text>
+    </row>
+    <row id="82">
+        <tStamp>1578844252</tStamp>
+        <level>warning</level>
+        <text>No NTP Response from: 195.113.144.201</text>
+    </row>
+    <row id="83">
+        <tStamp>1578844265</tStamp>
+        <level>warning</level>
+        <text>MQTT Connection Failed -1Connection failed</text>
+    </row>
+    <row id="84">
+        <tStamp>1578844810</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="85">
+        <tStamp>1578844810</tStamp>
+        <level>info</level>
+        <text>SSID: </text>
+    </row>
+    <row id="86">
+        <tStamp>1578844810</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="87">
+        <tStamp>1578844810</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="88">
+        <tStamp>1578844810</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="89">
+        <tStamp>1578844810</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="90">
+        <tStamp>1578844810</tStamp>
+        <level>info</level>
+        <text>DNS: 8.8.8.8</text>
+    </row>
+    <row id="91">
+        <tStamp>1578844810</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 100%</text>
+    </row>
+    <row id="92">
+        <tStamp>1578844812</tStamp>
+        <level>warning</level>
+        <text>No NTP Response from: 195.113.144.201</text>
+    </row>
+    <row id="93">
+        <tStamp>1578844825</tStamp>
+        <level>warning</level>
+        <text>MQTT Connection Failed -1Connection failed</text>
+    </row>
+    <row id="94">
+        <tStamp>1578844985</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="95">
+        <tStamp>1578845024</tStamp>
+        <level>info</level>
+        <text>SSID: slivnogate2</text>
+    </row>
+    <row id="96">
+        <tStamp>1578845024</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="97">
+        <tStamp>1578845024</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="98">
+        <tStamp>1578845024</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="99">
+        <tStamp>1578845024</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="100">
+        <tStamp>1578845024</tStamp>
+        <level>info</level>
+        <text>DNS: 8.8.8.8</text>
+    </row>
+    <row id="101">
+        <tStamp>1578845024</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 86%</text>
+    </row>
+    <row id="102">
+        <tStamp>1578845077</tStamp>
+        <level>info</level>
+        <text>Restart</text>
+    </row>
+    <row id="103">
+        <tStamp>1578845083</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="104">
+        <tStamp>1578845083</tStamp>
+        <level>info</level>
+        <text>SSID: slivnogate2</text>
+    </row>
+    <row id="105">
+        <tStamp>1578845083</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="106">
+        <tStamp>1578845083</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="107">
+        <tStamp>1578845083</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="108">
+        <tStamp>1578845083</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="109">
+        <tStamp>1578845083</tStamp>
+        <level>info</level>
+        <text>DNS: 8.8.8.8</text>
+    </row>
+    <row id="110">
+        <tStamp>1578845083</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 100%</text>
+    </row>
+    <row id="111">
+        <tStamp>1578845085</tStamp>
+        <level>warning</level>
+        <text>No NTP Response from: 195.113.144.201</text>
+    </row>
+    <row id="112">
+        <tStamp>1578845232</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="113">
+        <tStamp>1578845232</tStamp>
+        <level>info</level>
+        <text>SSID: slivnogate2</text>
+    </row>
+    <row id="114">
+        <tStamp>1578845232</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="115">
+        <tStamp>1578845232</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="116">
+        <tStamp>1578845232</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="117">
+        <tStamp>1578845232</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="118">
+        <tStamp>1578845232</tStamp>
+        <level>info</level>
+        <text>DNS: 8.8.8.8</text>
+    </row>
+    <row id="119">
+        <tStamp>1578845232</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 52%</text>
+    </row>
+    <row id="120">
+        <tStamp>1578845234</tStamp>
+        <level>warning</level>
+        <text>No NTP Response from: 195.113.144.201</text>
+    </row>
+    <row id="121">
+        <tStamp>1578845520</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="122">
+        <tStamp>1578845525</tStamp>
+        <level>info</level>
+        <text>SSID: slivnogate2</text>
+    </row>
+    <row id="123">
+        <tStamp>1578845525</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="124">
+        <tStamp>1578845525</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="125">
+        <tStamp>1578845525</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="126">
+        <tStamp>1578845525</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="127">
+        <tStamp>1578845525</tStamp>
+        <level>info</level>
+        <text>DNS: 8.8.8.8</text>
+    </row>
+    <row id="128">
+        <tStamp>1578845525</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 84%</text>
+    </row>
+    <row id="129">
+        <tStamp>1578845528</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="130">
+        <tStamp>1578845532</tStamp>
+        <level>info</level>
+        <text>SSID: slivnogate2</text>
+    </row>
+    <row id="131">
+        <tStamp>1578845532</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="132">
+        <tStamp>1578845532</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="133">
+        <tStamp>1578845532</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="134">
+        <tStamp>1578845532</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="135">
+        <tStamp>1578845532</tStamp>
+        <level>info</level>
+        <text>DNS: 8.8.8.8</text>
+    </row>
+    <row id="136">
+        <tStamp>1578845532</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 84%</text>
+    </row>
+    <row id="137">
+        <tStamp>1578845573</tStamp>
+        <level>info</level>
+        <text>Restart</text>
+    </row>
+    <row id="138">
+        <tStamp>1578845579</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="139">
+        <tStamp>1578845632</tStamp>
+        <level>info</level>
+        <text>SSID: slivnogate2</text>
+    </row>
+    <row id="140">
+        <tStamp>1578845632</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="141">
+        <tStamp>1578845632</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.140</text>
+    </row>
+    <row id="142">
+        <tStamp>1578845632</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="143">
+        <tStamp>1578845632</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="144">
+        <tStamp>1578845632</tStamp>
+        <level>info</level>
+        <text>DNS: 8.8.8.8</text>
+    </row>
+    <row id="145">
+        <tStamp>1578845632</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 84%</text>
+    </row>
+    <row id="146">
+        <tStamp>1578845687</tStamp>
+        <level>info</level>
+        <text>Restart</text>
+    </row>
+    <row id="147">
+        <tStamp>1578845693</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="148">
+        <tStamp>1578845693</tStamp>
+        <level>info</level>
+        <text>SSID: </text>
+    </row>
+    <row id="149">
+        <tStamp>1578845693</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="150">
+        <tStamp>1578845693</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="151">
+        <tStamp>1578845693</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="152">
+        <tStamp>1578845693</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="153">
+        <tStamp>1578845693</tStamp>
+        <level>info</level>
+        <text>DNS: 8.8.8.8</text>
+    </row>
+    <row id="154">
+        <tStamp>1578845693</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 100%</text>
+    </row>
+    <row id="155">
+        <tStamp>1578845695</tStamp>
+        <level>warning</level>
+        <text>No NTP Response from: 195.113.144.201</text>
+    </row>
+    <row id="156">
+        <tStamp>1578845708</tStamp>
+        <level>warning</level>
+        <text>MQTT Connection Failed -1Connection failed</text>
+    </row>
+    <row id="157">
+        <tStamp>1578845906</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="158">
+        <tStamp>1578845964</tStamp>
+        <level>info</level>
+        <text>SSID: slivnogate2</text>
+    </row>
+    <row id="159">
+        <tStamp>1578845964</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="160">
+        <tStamp>1578845964</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="161">
+        <tStamp>1578845964</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="162">
+        <tStamp>1578845964</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="163">
+        <tStamp>1578845964</tStamp>
+        <level>info</level>
+        <text>DNS: 8.8.8.8</text>
+    </row>
+    <row id="164">
+        <tStamp>1578845964</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 84%</text>
+    </row>
+    <row id="165">
+        <tStamp>1578845994</tStamp>
+        <level>info</level>
+        <text>Restart</text>
+    </row>
+    <row id="166">
+        <tStamp>1578846000</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="167">
+        <tStamp>1578846042</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="168">
+        <tStamp>1578846130</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="169">
+        <tStamp>1578846130</tStamp>
+        <level>info</level>
+        <text>SSID: </text>
+    </row>
+    <row id="170">
+        <tStamp>1578846130</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="171">
+        <tStamp>1578846130</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="172">
+        <tStamp>1578846130</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="173">
+        <tStamp>1578846130</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="174">
+        <tStamp>1578846130</tStamp>
+        <level>info</level>
+        <text>DNS: 8.8.8.8</text>
+    </row>
+    <row id="175">
+        <tStamp>1578846130</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 100%</text>
+    </row>
+    <row id="176">
+        <tStamp>1578846132</tStamp>
+        <level>warning</level>
+        <text>No NTP Response from: 195.113.144.201</text>
+    </row>
+    <row id="177">
+        <tStamp>1578846145</tStamp>
+        <level>warning</level>
+        <text>MQTT Connection Failed -1Connection failed</text>
+    </row>
+    <row id="178">
+        <tStamp>1578846240</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="179">
+        <tStamp>1578846240</tStamp>
+        <level>info</level>
+        <text>SSID: </text>
+    </row>
+    <row id="180">
+        <tStamp>1578846240</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="181">
+        <tStamp>1578846240</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="182">
+        <tStamp>1578846240</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="183">
+        <tStamp>1578846240</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="184">
+        <tStamp>1578846240</tStamp>
+        <level>info</level>
+        <text>DNS: (IP unset)</text>
+    </row>
+    <row id="185">
+        <tStamp>1578846240</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 100%</text>
+    </row>
+    <row id="186">
+        <tStamp>1578846242</tStamp>
+        <level>warning</level>
+        <text>No NTP Response from: 195.113.144.201</text>
+    </row>
+    <row id="187">
+        <tStamp>1578846250</tStamp>
+        <level>warning</level>
+        <text>MQTT Connection Failed -1Connection failed</text>
+    </row>
+    <row id="188">
+        <tStamp>1578846354</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="189">
+        <tStamp>1578846451</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="190">
+        <tStamp>1578846451</tStamp>
+        <level>info</level>
+        <text>SSID: </text>
+    </row>
+    <row id="191">
+        <tStamp>1578846451</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="192">
+        <tStamp>1578846451</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="193">
+        <tStamp>1578846451</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="194">
+        <tStamp>1578846451</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="195">
+        <tStamp>1578846451</tStamp>
+        <level>info</level>
+        <text>DNS: (IP unset)</text>
+    </row>
+    <row id="196">
+        <tStamp>1578846451</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 100%</text>
+    </row>
+    <row id="197">
+        <tStamp>1578846453</tStamp>
+        <level>warning</level>
+        <text>No NTP Response from: 195.113.144.201</text>
+    </row>
+    <row id="198">
+        <tStamp>1578846461</tStamp>
+        <level>warning</level>
+        <text>MQTT Connection Failed -1Connection failed</text>
+    </row>
+    <row id="199">
+        <tStamp>1578846510</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="200">
+        <tStamp>1578846510</tStamp>
+        <level>info</level>
+        <text>SSID: </text>
+    </row>
+    <row id="201">
+        <tStamp>1578846510</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="202">
+        <tStamp>1578846510</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="203">
+        <tStamp>1578846510</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="204">
+        <tStamp>1578846510</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="205">
+        <tStamp>1578846510</tStamp>
+        <level>info</level>
+        <text>DNS: (IP unset)</text>
+    </row>
+    <row id="206">
+        <tStamp>1578846510</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 100%</text>
+    </row>
+    <row id="207">
+        <tStamp>1578846512</tStamp>
+        <level>warning</level>
+        <text>No NTP Response from: 195.113.144.201</text>
+    </row>
+    <row id="208">
+        <tStamp>1578846520</tStamp>
+        <level>warning</level>
+        <text>MQTT Connection Failed -1Connection failed</text>
+    </row>
+    <row id="209">
+        <tStamp>1578846643</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="210">
+        <tStamp>1578846643</tStamp>
+        <level>info</level>
+        <text>SSID: </text>
+    </row>
+    <row id="211">
+        <tStamp>1578846643</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="212">
+        <tStamp>1578846643</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="213">
+        <tStamp>1578846643</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="214">
+        <tStamp>1578846643</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="215">
+        <tStamp>1578846643</tStamp>
+        <level>info</level>
+        <text>DNS: (IP unset)</text>
+    </row>
+    <row id="216">
+        <tStamp>1578846643</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 100%</text>
+    </row>
+    <row id="217">
+        <tStamp>1578846645</tStamp>
+        <level>warning</level>
+        <text>No NTP Response from: 195.113.144.201</text>
+    </row>
+    <row id="218">
+        <tStamp>1578846653</tStamp>
+        <level>warning</level>
+        <text>MQTT Connection Failed -1Connection failed</text>
+    </row>
+    <row id="219">
+        <tStamp>1578846729</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="220">
+        <tStamp>1578846729</tStamp>
+        <level>info</level>
+        <text>SSID: </text>
+    </row>
+    <row id="221">
+        <tStamp>1578846729</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="222">
+        <tStamp>1578846729</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="223">
+        <tStamp>1578846729</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="224">
+        <tStamp>1578846729</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="225">
+        <tStamp>1578846729</tStamp>
+        <level>info</level>
+        <text>DNS: (IP unset)</text>
+    </row>
+    <row id="226">
+        <tStamp>1578846729</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 100%</text>
+    </row>
+    <row id="227">
+        <tStamp>1578846731</tStamp>
+        <level>warning</level>
+        <text>No NTP Response from: 195.113.144.201</text>
+    </row>
+    <row id="228">
+        <tStamp>1578846739</tStamp>
+        <level>warning</level>
+        <text>MQTT Connection Failed -1Connection failed</text>
+    </row>
+    <row id="229">
+        <tStamp>1578846950</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="230">
+        <tStamp>1578847013</tStamp>
+        <level>info</level>
+        <text>SSID: slivnogate2</text>
+    </row>
+    <row id="231">
+        <tStamp>1578847013</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="232">
+        <tStamp>1578847013</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.140</text>
+    </row>
+    <row id="233">
+        <tStamp>1578847013</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="234">
+        <tStamp>1578847013</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="235">
+        <tStamp>1578847013</tStamp>
+        <level>info</level>
+        <text>DNS: 8.8.8.8</text>
+    </row>
+    <row id="236">
+        <tStamp>1578847013</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 66%</text>
+    </row>
+    <row id="237">
+        <tStamp>1578847063</tStamp>
+        <level>info</level>
+        <text>Restart</text>
+    </row>
+    <row id="238">
+        <tStamp>1578847069</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="239">
+        <tStamp>1578847074</tStamp>
+        <level>info</level>
+        <text>SSID: slivnogate2</text>
+    </row>
+    <row id="240">
+        <tStamp>1578847074</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="241">
+        <tStamp>1578847074</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="242">
+        <tStamp>1578847074</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="243">
+        <tStamp>1578847074</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="244">
+        <tStamp>1578847074</tStamp>
+        <level>info</level>
+        <text>DNS: 8.8.8.8</text>
+    </row>
+    <row id="245">
+        <tStamp>1578847074</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 64%</text>
+    </row>
+    <row id="246">
+        <tStamp>1578847209</tStamp>
+        <level>info</level>
+        <text>Restart</text>
+    </row>
+    <row id="247">
+        <tStamp>1578847215</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="248">
+        <tStamp>1578847222</tStamp>
+        <level>info</level>
+        <text>SSID: slivnogate2</text>
+    </row>
+    <row id="249">
+        <tStamp>1578847223</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="250">
+        <tStamp>1578847223</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.140</text>
+    </row>
+    <row id="251">
+        <tStamp>1578847223</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="252">
+        <tStamp>1578847223</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="253">
+        <tStamp>1578847223</tStamp>
+        <level>info</level>
+        <text>DNS: 8.8.8.8</text>
+    </row>
+    <row id="254">
+        <tStamp>1578847223</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 76%</text>
+    </row>
+    <row id="255">
+        <tStamp>1578847225</tStamp>
+        <level>warning</level>
+        <text>No NTP Response from: 195.113.144.201</text>
+    </row>
+    <row id="256">
+        <tStamp>1578847238</tStamp>
+        <level>warning</level>
+        <text>MQTT Connection Failed -1Connection failed</text>
+    </row>
+    <row id="257">
+        <tStamp>1578847265</tStamp>
+        <level>info</level>
+        <text>Restart</text>
+    </row>
+    <row id="258">
+        <tStamp>1578847272</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="259">
+        <tStamp>1578847277</tStamp>
+        <level>info</level>
+        <text>SSID: slivnogate2</text>
+    </row>
+    <row id="260">
+        <tStamp>1578847278</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="261">
+        <tStamp>1578847278</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="262">
+        <tStamp>1578847278</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="263">
+        <tStamp>1578847278</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="264">
+        <tStamp>1578847278</tStamp>
+        <level>info</level>
+        <text>DNS: 8.8.8.8</text>
+    </row>
+    <row id="265">
+        <tStamp>1578847278</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 76%</text>
+    </row>
+    <row id="266">
+        <tStamp>1578847434</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="267">
+        <tStamp>1578847439</tStamp>
+        <level>info</level>
+        <text>SSID: slivnogate2</text>
+    </row>
+    <row id="268">
+        <tStamp>1578847439</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="269">
+        <tStamp>1578847440</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="270">
+        <tStamp>1578847440</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="271">
+        <tStamp>1578847440</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="272">
+        <tStamp>1578847440</tStamp>
+        <level>info</level>
+        <text>DNS: 8.8.8.8</text>
+    </row>
+    <row id="273">
+        <tStamp>1578847440</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 70%</text>
+    </row>
+    <row id="274">
+        <tStamp>1578847676</tStamp>
+        <level>info</level>
+        <text>Started</text>
+    </row>
+    <row id="275">
+        <tStamp>1578847680</tStamp>
+        <level>info</level>
+        <text>SSID: slivnogate2</text>
+    </row>
+    <row id="276">
+        <tStamp>1578847681</tStamp>
+        <level>info</level>
+        <text>MAC: 38:2B:78:04:04:6C</text>
+    </row>
+    <row id="277">
+        <tStamp>1578847681</tStamp>
+        <level>info</level>
+        <text>IP Address: 10.0.0.41</text>
+    </row>
+    <row id="278">
+        <tStamp>1578847681</tStamp>
+        <level>info</level>
+        <text>Gateway: 10.0.0.138</text>
+    </row>
+    <row id="279">
+        <tStamp>1578847681</tStamp>
+        <level>info</level>
+        <text>Mask: 255.255.255.0</text>
+    </row>
+    <row id="280">
+        <tStamp>1578847681</tStamp>
+        <level>info</level>
+        <text>DNS: 8.8.8.8</text>
+    </row>
+    <row id="281">
+        <tStamp>1578847681</tStamp>
+        <level>info</level>
+        <text>Signal Strength (RSSI): 46%</text>
+    </row>
+</logs>

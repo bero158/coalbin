@@ -1,0 +1,191 @@
+body {
+background-color: lightblue;
+height: 100vh;
+margin: auto;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+}
+li {
+    padding-bottom: 5px;
+}
+p {
+    font-family: verdana;
+    font-size: 20px;
+}
+#wrap {
+    margin: 0 auto;
+    padding-left: 10px;
+    padding-top: 10px;
+    float: left;
+}
+#wrap-row {
+    float: none;
+    margin:0 auto;
+    display: inline-block;
+}
+#title {
+    float: left;
+    width:200px;
+    text-align: left;
+}
+#value {
+    float: left;
+    width:200px;
+    text-align: right;
+}
+#unit {
+    float: left;
+    width: 45px;
+    padding-left: 5px;
+    margin-left: 5px;
+    text-align: left;
+}
+#set-button {
+    float: left;
+    width: 140px;
+}
+input {
+    width: 100%;
+}
+select {
+    width: 100%;
+    border: 1px;
+    padding: 2px;
+}
+button {
+    width: 100%;
+}
+table {
+    font-family: arial, sans-serif;
+    border-collapse: collapse;
+    margin-bottom: 14px;
+  }
+fieldset {
+    max-width: 1000px;
+}  
+th {
+    border: 1px solid #dddddd;
+    text-align: center;
+}
+td {
+    border: 1px solid #dddddd;
+    text-align: left;
+    font-size: small;
+    min-width: 30px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+  
+tr:nth-child(even) {
+    background-color: #dddddd;
+}
+#header {
+    margin-top: 10px;
+    margin-left: 10px;
+    display: block;
+    float: left;
+    min-width: 1000px;
+}
+#left-picture {
+    width: 200px;
+    float: left;
+    position: relative;
+}
+#actualdata {
+    float: left;
+    height: 100%;
+    min-width: 500px;
+    margin-left: 14px;
+}
+#actualdataframe {
+    float: left;
+    min-height: 180px;
+    width: 100%;
+    border: none;
+}
+#gaugeframe {
+    float: left;
+    width: 100%;
+    height: 50%;
+    border: none;
+}
+#main {
+    float: left;
+    width: 100%;
+}
+#left-menu {
+    float: left;
+    width: 200px;
+    height: 100%;
+}
+#result {
+    float: left;
+    height: 100%;
+    min-width: 1000px;
+    min-height: 550px;
+    margin-left: 14px;
+}
+#resultframe {
+    float: left;
+    width: 100%;
+    min-height: 500px;
+    border: none;
+    border-top-style: solid;
+    border-top-width: 2px;
+}
+#fileinput {
+    width: 200px;
+    margin-bottom: 0px;
+    float: left;
+}
+
+#row {
+    display: flex;
+    margin-bottom: 4px;
+}
+.col-rownr {
+	text-align: right;
+}
+.col-value {
+	text-align: right;
+}
+#meter {
+    height: inherit;
+    margin: auto;
+    position: absolute;
+}
+
+#meter_needle {
+    left: 0;
+    right: 0;
+    margin: auto;
+    position: absolute;
+    transform-origin: 51% 91%;
+    height: inherit;
+}
+#gauge {
+    display: block;
+    height: 100px;
+}
+#lpvalues {
+    padding-top: 4px;
+    display: inline-block;
+    margin: auto;
+}
+.lpvalue {
+    text-align: center;
+    float: left;
+    margin-left: 2px;
+    margin-right: 2px;
+    padding-left: 2px;
+    padding-right: 2px;
+    font-size: small;
+    border: 1px;
+    border-style: solid;
+    display: block;
+    left: 0;
+    right: 0;
+}
